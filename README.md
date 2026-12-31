@@ -16,9 +16,9 @@
 
 ## 🎯 About Me
 
-I'm an undergraduate pursuing a **Bachelor's in Business Analytics** at **United International University (UIU)**. I work with data end-to-end — cleaning and modeling it, running statistical analysis, and turning it into dashboards and insights that support real business decisions.
+I'm an undergraduate pursuing a **Bachelor's in Business Analytics** at **United International University (UIU)**. I work with data end-to-end, cleaning and modeling it, running statistical analysis, and turning it into dashboards and insights that support real business decisions.
 
-I'm currently applying analytics methods on a capstone research project studying SME business performance, and I'm actively looking for opportunities as a **Data Analyst / Business Analyst**.
+I'm currently applying analytics methods to a capstone research project studying SME business performance, and I'm actively looking for opportunities as a **Data Analyst / Business Analyst**.
 
 <br/>
 
