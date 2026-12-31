@@ -16,9 +16,11 @@
 
 ## 🎯 About Me
 
-I'm an undergraduate pursuing a **Bachelor's in Business Analytics** at **United International University (UIU)**. I work with data end-to-end, cleaning and modeling it, running statistical analysis, and turning it into dashboards and insights that support real business decisions.
+I'm a **Business Analytics** undergraduate at **United International University (UIU)** who enjoys turning messy data into clear answers that help businesses decide what to do next. I work across the full analytics process: cleaning and modeling data, running statistical analyses, and presenting findings in dashboards people can act on.
 
-I'm currently applying analytics methods to a capstone research project studying SME business performance, and I'm actively looking for opportunities as a **Data Analyst / Business Analyst**.
+For my capstone, I'm using regression, mediation, and moderation analysis on real firm-level survey data to explore how digital technology adoption relates to SME business performance.
+
+💼 I'm looking for a **Data Analyst / Business Analyst** role where I can solve real business problems, keep learning, and contribute to a data-driven team.
 
 <br/>
 
@@ -29,20 +31,19 @@ I'm currently applying analytics methods to a capstone research project studying
 <td width="50%">
 
 📊 **Data Analysis & Statistics**
-Exploratory analysis, hypothesis testing, regression modeling
+Finding what drives performance through exploratory analysis, hypothesis testing, and regression modeling
 
 📈 **Dashboards & Visualization**
-Interactive dashboards & reports in Power BI and Tableau
+Turning complex data into clear, interactive Power BI and Tableau dashboards that support decisions
 
 </td>
 <td width="50%">
 
 🧮 **Data Wrangling**
-Cleaning and structuring raw datasets with Excel, SQL & R
+Transforming messy raw data into reliable, analysis-ready datasets using SQL, Excel and R
 
 🐍 **Scripting & Automation**
-Python for data pipelines and analysis workflows
-
+Using Python to clean, explore and visualize data, and to automate repetitive analysis tasks
 </td>
 </tr>
 </table>
